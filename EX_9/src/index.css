@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* GENERAL */
+
+h1,
+h2,
+h3 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* SIMPLE CARD */
+
+.simple-card {
+  width: 500px;
+  margin-bottom: 30px;
+}
+
+/* WEBSITE */
+
+.website-section {
+  margin-top: 30px;
+}
+
+/* EXERCISE 4 */
+
+.exercise4-container {
+  width: 620px;
+  height: 150px;
+
+  border: 3px solid rgba(0, 170, 255, 0.508);
+
+  display: flex;
+
+  margin-top: 20px;
+
+  background-color: #f5f5f5;
+
+  overflow: hidden;
+}
+
+.image-box {
+  width: 125px;
+  height: 100%;
+
+  background-color: #efe3a3;
+
+  border-right: 2px solid orange;
+
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.personal-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.content-box {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+}
+
+.title {
+  color: #e38b22;
+
+  border-bottom: 2px solid orange;
+
+  padding: 10px 15px;
+
+  font-size: 42px;
+
+  font-weight: bold;
+
+  margin: 0;
+
+  line-height: 1.2;
+}
+
+.description {
+  background-color: #e5e5e5;
+
+  flex: 1;
+
+  padding: 15px;
+
+  font-size: 26px;
+
+  color: gray;
+
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+}
+/* EXERCISE 9.5 */
+
+.website-wrapper {
+  width: 900px;
+
+  margin-top: 30px;
+
+  background-color: white;
+}
+
+/* HEADER */
+
+.website-header {
+  background-color: #dd8b2c;
+
+  height: 120px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.website-logo {
+  width: 260px;
+
+  background-color: white;
+
+  padding: 10px;
+}
+
+/* MENU */
+
+.website-menu {
+  background-color: #dd8b2c;
+
+  color: white;
+
+  text-align: center;
+
+  padding-bottom: 10px;
+
+  font-size: 12px;
+}
+
+.website-menu span {
+  margin: 0 10px;
+}
+
+/* CONTENT */
+
+.website-content {
+  text-align: center;
+
+  padding: 40px 20px;
+}
+
+.website-content h2 {
+  margin-top: 20px;
+
+  margin-bottom: 10px;
+
+  font-size: 28px;
+}
+
+.website-content p {
+  color: #555;
+
+  margin-bottom: 30px;
+
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+.website-footer {
+  background-color: #e2bf73;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+  font-size: 12px;
+}

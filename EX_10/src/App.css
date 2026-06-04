@@ -1,0 +1,102 @@
+.pizza-page {
+  max-width: 1150px;
+  margin: auto;
+  background-color: #2f2f2f;
+  min-height: 100vh;
+}
+
+.top-navbar {
+  background-color: #222;
+  padding: 12px 0;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: bold;
+  margin-right: 50px;
+}
+
+.search-box input {
+  width: 230px;
+}
+
+.banner {
+  height: 330px;
+  background-image: url("https://images.unsplash.com/photo-1513104890138-7c749659a591");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.banner-content {
+  position: absolute;
+  bottom: 65px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+}
+
+.banner-content h1 {
+  font-size: 34px;
+}
+
+.menu-section {
+  padding: 35px 0;
+}
+
+.menu-section h2,
+.booking-section h2 {
+  color: white;
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.pizza-card {
+  position: relative;
+  border-radius: 0;
+  margin-bottom: 25px;
+}
+
+.pizza-card img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.sale-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: yellow;
+  color: black;
+  padding: 4px 18px;
+  font-weight: bold;
+  z-index: 2;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 5px;
+}
+
+.new-price {
+  color: orange;
+  font-weight: bold;
+}
+
+.buy-btn {
+  width: 100%;
+  background-color: #333;
+  border: none;
+}
+
+.booking-section {
+  padding: 25px 0 70px;
+}
+
+.send-btn {
+  background-color: orange;
+  border: none;
+  padding: 10px 35px;
+}
